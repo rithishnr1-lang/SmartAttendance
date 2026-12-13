@@ -27,3 +27,13 @@ To make attendance management easier, faster and more accurate in educational in
 
 ## Developer
 Rithesh Kumar N R
+## Screenshots
+
+### Admin Dashboard
+![Admin Dashboard](admin-dashboard.png)
+
+### Teacher Dashboard
+![Teacher Dashboard](teacher-dashboard.png)
+
+### Student Dashboard
+![Student Dashboard](student-dashboard.png)
