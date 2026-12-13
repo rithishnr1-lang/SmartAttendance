@@ -30,10 +30,10 @@ Rithesh Kumar N R
 ## Screenshots
 
 ### Admin Dashboard
-![Admin Dashboard](admin-dashboard.png)
+![Admin](./admin-dashboard.png)
 
 ### Teacher Dashboard
-![Teacher Dashboard](teacher-dashboard.png)
+![Teacher](./teacher-dashboard.png)
 
 ### Student Dashboard
-![Student Dashboard](student-dashboard.png)
+![Student](./student-dashboard.png)
